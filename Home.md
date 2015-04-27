@@ -2,6 +2,6 @@ Welcome to the PB138---Kartoteka wiki!
 
 
 # Developers:
- * Dominik Labuda
- * Peter Stanko
- * Peter Zaoral 
+ * Dominik Labuda - Communication and issue manager
+ * Peter Stanko - Project Manager
+ * Peter Zaoral - Developer
