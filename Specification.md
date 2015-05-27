@@ -21,11 +21,11 @@
 * Save/Save As document
 * Add/Update/Remove Category
 * Add/Update/Remove Movie
+* Keyboard shortcuts
 
 ## Features TODO:
-* Shortcuts for actions(Add film, category...) - _Dominik Labuda_
 * Toolbar for actions(Add film, category...) - TODO
-* Find movie - _Dominik Labuda_
+* Find movie - TODO
 * Change movie category - TODO
 
 
