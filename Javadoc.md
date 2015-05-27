@@ -1,6 +1,4 @@
-Versions:
+## Versions:
 
-<ul>
-<li><a href="http://is.muni.cz/www/410150/pb138javadoc/2015_05_26/">2015-05-26</a></li>
-<li><a href="http://is.muni.cz/www/410150/pb138javadoc/2015_05_18/">2015-05-18</a></li>
-</ul>
+* <a href="http://is.muni.cz/www/410150/pb138javadoc/2015_05_26/">2015-05-26</a>
+* <a href="http://is.muni.cz/www/410150/pb138javadoc/2015_05_18/">2015-05-18</a>
