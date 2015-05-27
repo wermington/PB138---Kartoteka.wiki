@@ -32,6 +32,7 @@
 ## Optional TODO:
 * Unit TESTS - TODO _(Peter Stanko)_
 * While removing category offer transition of the movies to another category - TODO
+* Convert message dialogs to JavaFX from Swing
 
 
 
