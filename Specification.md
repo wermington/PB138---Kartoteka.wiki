@@ -15,6 +15,12 @@
 * **Logging** - _Peter Stanko_ - **In Progress**
 * **Design** - _Peter Stanko_ - **In Progress**
 
+## Features:
+* Create new document with required fields
+* Open Existing document
+* Save/Save As document
+* Add/Update/Remove Category
+* Add/Update/Remove Movie
 
 ## Features TODO:
 * Shortcuts for actions(Add film, category...) - _Dominik Labuda_
@@ -25,6 +31,7 @@
 
 ## Optional TODO:
 * Unit TESTS - TODO _(Peter Stanko)_
+* While removing category offer transition of the movies to another category - TODO
 
 
 
