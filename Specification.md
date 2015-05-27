@@ -17,7 +17,7 @@
 
 
 ## Features TODO:
-* Shortcuts for actions(Add film, category...) - TODO
+* Shortcuts for actions(Add film, category...) - _Dominik Labuda_
 * Toolbar for actions(Add film, category...) - TODO
 * Find movie - _Dominik Labuda_
 * Change movie category - TODO
