@@ -32,7 +32,7 @@ Students will implement desktop application in Java programming language, which 
 * Remove category empty category from database
 * Change medium category.
 
-
+Application GUI should meet  [CUA](http://www.research.ibm.com/journal/sj/273/ibmsj2703E.pdf) standards. 
 #### Developers:
 
   * [Dominik Labuda (410150) (Dominick1993)] (https://github.com/Dominick1993) - Software Engineer
