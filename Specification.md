@@ -22,11 +22,11 @@
 * Add/Update/Remove Category
 * Add/Update/Remove Movie
 * Keyboard shortcuts
+* Toolbar for actions
+* Filter movies by name
 
 ## Features TODO:
-* Toolbar for actions(Add film, category...) - TODO
-* Find movie - TODO
-* Change movie category - TODO
+* Change movie category - _Dominik Labuda_
 
 
 ## Optional TODO:
