@@ -16,6 +16,16 @@
 
 ![UML Diagram](https://i.imgur.com/GU4LTxr.jpg)
 
+## Library dependencies
+![Dependencies](https://i.imgur.com/UZkMHc8.jpg)
 
+## Class diagram 
 
-## Class diagram - TODO
+#### Entities
+![Entities](https://i.imgur.com/bPveC31.jpg)
+
+#### Loader
+![File loader](https://i.imgur.com/I1nM3Xt.png)
+
+#### Managers
+![Manager](https://i.imgur.com/WcFs7AU.png)
