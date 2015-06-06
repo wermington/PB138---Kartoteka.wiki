@@ -34,7 +34,7 @@
 
 ## Optional TODO:
 * While removing category offer transition of the movies to another category - TODO
-* Disable Buttons ? - When not document loaded or created ?
+* Disable Buttons ? - When not document loaded or created ? -- solved by error messages
 * Convert message dialogs to JavaFX from Swing - DONE
 
 
