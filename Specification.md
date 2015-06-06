@@ -12,8 +12,7 @@
 ## Main Parts:
 * **"Backend" implementation** - _Peter Stanko_ - **In refactor/Testing**
 * **"Frontend" implementation** - _Dominik Labuda_, _Peter Zaoral_ - **In Progress**
-* **Logging** - _Peter Stanko_ - **In Progress**
-* **Design** - _Peter Stanko_ - **In Progress**
+
 
 ## Features:
 * Create new document with required fields
@@ -24,9 +23,13 @@
 * Keyboard shortcuts
 * Toolbar for actions
 * Filter movies by name
+* Logging
+* Internalisation
+* Change movie category
 
 ## Features TODO:
-* Change movie category - _Dominik Labuda_
+* Presentation - Peter Stanko, Dominik Labuda, Peter Zaoral
+* Final report - DocBook - Dominik Labuda, Peter Stanko, Peter Zaoral
 
 
 ## Optional TODO:
