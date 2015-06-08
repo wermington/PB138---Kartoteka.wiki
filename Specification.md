@@ -10,8 +10,8 @@
 
 
 ## Main Parts:
-* **"Backend" implementation** - _Peter Stanko_ - **In refactor/Testing**
-* **"Frontend" implementation** - _Dominik Labuda_, _Peter Zaoral_ - **In Progress**
+* **"Backend" implementation** - _Peter Stanko_ - **DONE**
+* **"Frontend" implementation** - _Dominik Labuda_, _Peter Zaoral_ - **DONE**
 
 
 ## Features:
@@ -28,14 +28,13 @@
 * Change movie category
 
 ## Features TODO:
-* Presentation - Peter Stanko, Dominik Labuda, Peter Zaoral
-* Final report - DocBook - Dominik Labuda, Peter Stanko, Peter Zaoral
+* Presentation - Peter Stanko, Dominik Labuda, Peter Zaoral - **BETA DONE**
+* Final report - DocBook - Dominik Labuda, Peter Stanko, Peter Zaoral - ** BETA DONE**
 
 
 ## Optional TODO:
-* While removing category offer transition of the movies to another category - TODO
-* Disable Buttons ? - When not document loaded or created ? -- solved by error messages
-* Convert message dialogs to JavaFX from Swing - DONE
+* Disable Buttons ? - When not document loaded or created ? -- solved by error messages - **DONE**
+* Convert message dialogs to JavaFX from Swing - **DONE**
 
 
 
