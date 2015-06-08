@@ -1,4 +1,15 @@
-## Versions:
+## Final reports:
+* [Dominik Labuda](https://wermington.github.io/PB138---Kartoteka/doc/labuda/output.html)
+* [Peter Stanko](https://wermington.github.io/PB138---Kartoteka/doc/stanko/output.html)
+* [Peter Zaoral](https://wermington.github.io/PB138---Kartoteka/doc/zaoral/zaoral/output.html)
+
+
+## Presentation
+[Presentation](https://wermington.github.io/PB138---Kartoteka/doc/presentation/Prezentacia.odp)
+
+
+
+## Javadoc versions:
 
 * <a href="http://is.muni.cz/www/410150/pb138javadoc/2015_06_07/">2015-06-07</a>
 * <a href="http://is.muni.cz/www/410150/pb138javadoc/2015_06_06/">2015-06-06</a>
