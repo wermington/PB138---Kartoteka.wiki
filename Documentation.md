@@ -11,6 +11,7 @@
 
 ## Javadoc versions:
 
+* <a href="http://is.muni.cz/www/410150/pb138javadoc/2015_06_08/">2015-06-08</a>
 * <a href="http://is.muni.cz/www/410150/pb138javadoc/2015_06_07/">2015-06-07</a>
 * <a href="http://is.muni.cz/www/410150/pb138javadoc/2015_06_06/">2015-06-06</a>
 * <a href="http://is.muni.cz/www/410150/pb138javadoc/2015_05_30/">2015-05-30</a>
