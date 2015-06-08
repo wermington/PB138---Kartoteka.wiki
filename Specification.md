@@ -29,7 +29,7 @@
 
 ## Features TODO:
 * Presentation - Peter Stanko, Dominik Labuda, Peter Zaoral - **BETA DONE**
-* Final report - DocBook - Dominik Labuda, Peter Stanko, Peter Zaoral - ** BETA DONE**
+* Final report - DocBook - Dominik Labuda, Peter Stanko, Peter Zaoral - **BETA DONE**
 
 
 ## Optional TODO:
