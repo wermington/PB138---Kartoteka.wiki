@@ -6,8 +6,9 @@
 
 ## Presentation
 [Presentation - ODS ](https://wermington.github.io/PB138---Kartoteka/doc/presentation/Prezentacia.odp)
-
 [Presentation - PPTX ](https://wermington.github.io/PB138---Kartoteka/doc/presentation/Prezentacia.pptx)
+[Presentation - PDF ](https://wermington.github.io/PB138---Kartoteka/doc/presentation/Prezentacia.pdf)
+
 
 
 ## Javadoc versions:
